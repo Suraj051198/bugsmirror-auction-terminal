@@ -2,6 +2,8 @@
 
 **A real-time live auction bidding platform built with Next.js 16 and React 19**
 
+> 🚀 **[Live Demo](https://live-auction-terminal-task.netlify.app/)** | 📦 **[GitHub Repo](https://github.com/Suraj051198/bugsmirror-auction-terminal)**
+
 ---
 
 ## 📋 Project Overview
